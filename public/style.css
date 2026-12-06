@@ -261,21 +261,22 @@ img {
   flex-flow: row wrap;
   justify-content: center;
   gap: 40px;
+  font-size: 24px;
 }
 .index-image-container {
   height: 1080px;
 }
 .index-desc-container aside {
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
 }
 .index-desc-left, .index-desc-right {
   display: flex;
   flex-flow: row wrap;
-  justify-content: center;
-  align-items: center;
   max-width: 700px;
+  align-items: center;
+  justify-content: center;
 }
 .index-desc {
   max-width: 440px;
@@ -503,7 +504,7 @@ img {
   justify-content: center;
 }
 .about-text {
-  font-size: 14px;
+  font-size: 24px;
   max-width: 640px;
   padding: 40px 20px;
 }
@@ -615,6 +616,18 @@ img {
 .radio-toolbar input[type="radio"]:checked+label.jedi-radio {
   color: #961017;
 }
+@media screen and (max-width: 1200px) {
+  .index-poster-container {
+    visibility: hidden;
+    height: 0px;
+  }
+}
+@media screen and (max-width: 934px) {
+  .film-posters-container {
+    visibility: hidden;
+    height: 0px;
+  }
+}
 @media screen and (max-width: 760px) {
   .about-text-container {
     margin-top: 150px;
@@ -623,10 +636,6 @@ img {
 @media screen and (max-width: 700px) {
   .main-logo-container {
     margin-top: 150px;
-  }
-  .index-poster-container {
-    visibility: hidden;
-    height: 0px;
   }
   .film-logo-container {
     margin-top: 130px;
@@ -644,11 +653,10 @@ img {
   }
 }
 @media screen and (max-width: 430px) {
-  .film-posters-container {
-    visibility: hidden;
-    height: 0px;
-  }
   .about-text-container {
     margin-top: 200px;
+  }
+  .index-message-container p {
+    font-size: 20px;
   }
 }
