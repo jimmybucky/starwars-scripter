@@ -8,7 +8,7 @@ The site is live and can be found at [starwars-scripter.net](https://starwars-sc
 
 ## Star Wars Scripter CLI
 
-Much of the core logic of the application can be found in the [tools/cli_sw_scripter]() folder. This is the part of the system that extracts the data from the original film scripts. These files were created from pdf files using pdftotext.
+Much of the core logic of the application can be found in the [tools/cli_sw_scripter](https://github.com/jimmybucky/starwars-scripter/tree/main/tools/cli-sw-scripter) folder. This is the part of the system that extracts the data from the original film scripts. These files were created from pdf files using pdftotext.
 
 ```console
 pdftotext -layout starwars.pdf
