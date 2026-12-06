@@ -1,0 +1,55 @@
+<div class="film-main-container img-full-size bg-img-<%= @film[:code] %>">
+    <div class="film-container">
+        <div class="film-logo-container">
+            <img alt="<%= @film[:code] %>" src="/img/logos/<%= @film[:code] %>.png" />
+        </div>
+        <div class="film-details-container">
+            <div class="film-details">
+                <div class="film-stats-container">
+                    <div class="film-stats">
+                        <div>Title:</div>
+                        <div><%= @film[:title] %></div>
+                        <div>Full Title:</div>  
+                        <div><%= @film[:full_title] %></div>
+                        <div>Written by:</div>
+                        <div><%= @film[:written_by] %></div>
+                        <div>Draft:</div>
+                        <div><%= @film[:draft] %></div>
+                        <div>Draft Date:</div>
+                        <div><%= @film[:draft_date] %></div>
+                        <div>No of Pages:</div>
+                        <div><%= @film[:no_of_pages] %></div>  
+                        <div>No of Scenes:</div>
+                        <div><%= @scene_count %></div>
+                        <div>No of Characters:</div>
+                        <div><%= @no_of_characters %></div>
+                    </div>
+                </div>
+                <div class="film-posters-container">
+                    <img src="/img/posters/<%= @film[:code] %>-one.jpg" />
+                    <img src="/img/posters/<%= @film[:code] %>-two.jpg" />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="center-container far-away-container starwars-font">
+    <p>A long time ago in a galaxy far, far away...</p>
+</div>
+<div class="center-container img-crawl starwars-font">
+    <div class="crawl">
+        <% if @film[:number].to_i > 4 %>
+            <h3>Episode <%= @film[:roman_numeral] %></h3>
+            <h2><%= @film[:title] %></h2>
+        <% end %>
+        <p><%= @film[:intro_crawl][0] %></p>
+        <p><%= @film[:intro_crawl][1] %></p>
+        <p><%= @film[:intro_crawl][2] %></p>
+    </div>
+</div>
+<div class="container-padding">
+    <%= erb :"partials/scripter", :locals => { :scene => @scene, :scene_count => @scene_count, :scripter_style => @film[:code], :scripter_type => "film", :scripter_data => @film[:code] } %>
+</div>
+<div class="container-padding center-container img-container-size bg-img-characters-one">
+    <%= erb :"partials/characters", :locals => { :characters => @characters } %>
+</div>

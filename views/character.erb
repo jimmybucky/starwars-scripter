@@ -1,0 +1,34 @@
+<div class="character-container-container img-full-size bg-img-characters-one">
+    <div class="character-info">
+        <div class="character-info-header">
+            <h1><%= @character[:name] %></h1>
+        </div>   
+        <div class="character-info-image">
+            <img src="/img/characters/<%= @character[:image] %>-med.jpg" />
+            <div class="character-grid grid-font">
+                <div >Films</div>
+                <div class="grid-scene-header grid-scene">Scenes</div>
+                <% @films.each do | film | %>
+                    <div><%= film[:title] %></div>
+                    <div class="grid-scene"><%= film[:no_of_scenes] %>&nbspof&nbsp<%= film[:total_scenes] %></div>
+                <% end %>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-padding">
+    <div class="character-scripter-container">
+        <%= erb :"partials/scripter", :locals => { :scene => @scene, :scene_count => @scene_count, :scripter_style => "main", :scripter_type => "character", :scripter_data => @character[:slug] } %>
+    </div>
+    <div class="character-buttons-container">
+        <div class="film-radio header-font">
+            <%= erb :"partials/film_radio", :locals => { :films => @films, :character_slug => @character[:slug] } %>
+        </div>
+        <div class="character-radio header-font">
+            <%= erb :"partials/character_radio", :locals => { :characters => @scripter_characters, :button_style => @films[0][:code] } %>
+        </div>
+    </div>
+</div>
+<div class="container-padding center-container img-container-size bg-img-characters-two">
+    <%= erb :"partials/characters", :locals => { :characters => @characters } %>
+</div>

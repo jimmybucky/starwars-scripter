@@ -1,0 +1,32 @@
+<div class="scripter-container <%= scripter_style %>-border-colour">
+    <aside class="<%= scripter_style %>-colour"><i class="star-wars-icon fa fa-rebel"></i></aside>
+    <div id="scripter" class="scripter" data-id="<%= scene[:id] %>" data-number="<%= scene[:number] %>" data-style="<%= scripter_style %>" data-data="<%= scripter_data %>">
+        <div class="scripter-header">
+            <div class="scripter-title">
+                <h1 id="scripter-title"><%= scene[:ext] %> <%= scene[:title] %></h1>
+            </div>
+            <div class="scripter-number">
+                <h1 id="scripter-number"><%= scene[:number] %></h1>
+            </div>
+        </div>
+        <div class="scripter-screen">
+            <div id="scripter-scene-events" class="scripter-scene-event">
+            <% scene[:scene_events].each do | scene_event | %>
+                <p><span class="<%= scripter_style %>-colour<%= " scripter-intro" if (scene_event[:scene_event_type].eql?("intro_text")) %>"><%= scene_event[:text] %></span></p>
+            <% end %>
+            </div>
+        </div>
+        <div class="scripter-controls <%= scripter_style %>-background-colour">
+            <button id="first-scene" class="<%= scripter_style %>-background-colour" disabled="true" onclick="changeScene('<%= scripter_type %>', '<%= scripter_data %>', 'first')">first</button>
+            <button id="prev-ten-scene" class="<%= scripter_style %>-background-colour" disabled="true" onclick="changeScene('<%= scripter_type %>', '<%= scripter_data %>', 'prevTen')"><<</button>
+            <button id="prev-scene" class="<%= scripter_style %>-background-colour" disabled="true" onclick="changeScene('<%= scripter_type %>', '<%= scripter_data %>', 'prev')"><</button>
+            <div id="scripter-display" class="scripter-display">
+                <span><%= scene[:display] %></span>
+            </div>
+            <button id="next-scene" class="<%= scripter_style %>-background-colour" onclick="changeScene('<%= scripter_type %>', '<%= scripter_data %>', 'next')">></button>
+            <button id="next-ten-scene" class="<%= scripter_style %>-background-colour" onclick="changeScene('<%= scripter_type %>', '<%= scripter_data %>', 'nextTen')" <%= "disabled=true" if (scene[:scene_count].to_i < 10) %>>>></button>
+            <button id="last-scene" class="<%= scripter_style %>-background-colour" onclick="changeScene('<%= scripter_type %>', '<%= scripter_data %>', 'last')">last</button>
+        </div>
+    </div>
+    <aside class="<%= scripter_style %>-colour"><i class="star-wars-icon fa fa-empire"></i></aside>
+</div>

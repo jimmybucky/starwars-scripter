@@ -1,0 +1,8 @@
+<div id="character-radio-toolbar" class="radio-toolbar">
+    <input type="radio" id="character-radio-1" name="character-radios" value="all" onchange="changeCharacter(this);" autocomplete="off" checked>
+    <label for="character-radio-1" class="<%= button_style %>-radio">All</label>
+<% characters.each_with_index do | character, index | %>
+    <input type="radio" id="character-radio-<%= (index + 2) %>" name="character-radios" value="<%= character[:slug] %>" onchange="changeCharacter(this);" autocomplete="off">
+    <label for="character-radio-<%= (index + 2) %>" class="<%= button_style %>-radio"><%= character[:name] %></label>
+<% end %>
+</div>

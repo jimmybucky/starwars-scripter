@@ -1,0 +1,14 @@
+module Categories
+  REBEL = 0
+  IMPERIAL = 1
+  GANGSTER = 2
+  BOUNTY_HUNTER = 3
+  JEDI_KNIGHT = 4
+  JEDI_MASTER = 5
+  DARK_SIDE = 6
+  FIGHTER_PILOT = 7
+  PILOT = 8
+  SMUGGLER = 9
+  GAMBLER = 10
+  DROID = 11
+end

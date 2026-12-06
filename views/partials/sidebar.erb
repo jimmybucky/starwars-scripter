@@ -1,0 +1,5 @@
+<div>
+    <% groups.each do | group |%>
+        <%= erb :"partials/wiki_group", :locals => { :group => group } %>
+    <% end %>
+</div>

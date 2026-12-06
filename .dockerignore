@@ -1,0 +1,5 @@
+.DS_Store
+._*
+.ruby-lsp/
+tools/geminabox/
+db/sql/

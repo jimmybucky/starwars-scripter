@@ -1,0 +1,7 @@
+.DS_Store
+._*
+.ruby-lsp/
+Gemfile.lock
+db/starwars-scripter.*
+db/schema.rb
+.env

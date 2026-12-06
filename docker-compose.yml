@@ -1,0 +1,40 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "1977:1977"
+    environment:
+      DATABASE_URL: postgres://${DB_USERNAME}:${DB_PASSWORD}@db:5432/starwars_scripter
+      RACK_ENV: production
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - .:/app
+    networks:
+      - starwars-scripter-net
+
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: starwars_scripter
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - starwars-scripter-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sinatra -d starwars_scripter"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:
+
+networks:
+  starwars-scripter-net:
+    driver: bridge

@@ -1,0 +1,654 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+body, html {
+  height: 100%;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  color: #fff;
+  background-color: #000;
+}
+button::-moz-focus-inner, [type="button"]::-moz-focus-inner, [type="reset"]::-moz-focus-inner, [type="submit"]::-moz-focus-inner {
+  padding: 0;
+  border-style: none;
+}
+button {
+  font-family: monospace;
+}
+h1, h2 ,h3, h4, h5 {
+  line-height: 1.2em;
+}
+h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+p {
+  margin-bottom: 1rem;
+}
+a {
+  text-decoration: none;
+  outline: none;
+}
+img {
+  vertical-align: bottom;
+}
+.header-font {
+  font-family: "League Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.starwars-font {
+  font-family: "Special Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 87.5;
+}
+.star-wars-icon {
+  font-size: 100px;
+  padding: 60px;
+}
+.main-colour {
+  color: #2a3b5d;
+}
+.main-border-colour div {
+  border-color: #2a3b5d;
+}
+.main-background-colour {
+  background-color: #2a3b5d;
+}
+.starwars-colour {
+  color: #ffd959;
+}
+.starwars-border-colour div {
+  border-color: #ffd959;
+}
+.starwars-background-colour {
+  background-color: #ffd959;
+}
+.empire-colour {
+  color: #0196ff;
+}
+.empire-border-colour div {
+  border-color: #0196ff;
+}
+.empire-background-colour {
+  background-color: #0196ff;
+}
+.jedi-colour {
+  /* color: #ff0006; */
+  color: #961017;
+}
+.jedi-border-colour div {
+  border-color: #961017;
+}
+.jedi-background-colour {
+  background-color: #961017;
+}
+.grid-font {
+  font-size: 18px;
+}
+.navbar-fixed {
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  background-color: #000;
+}
+.navbar {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  width: inherit;
+}
+.navbar li {
+  list-style-type: none;
+  padding: 14px 6px;
+  transition: background-color 0.3s, color 0.6s;
+}
+.navbar a {
+  font-size: 34px;
+  text-transform: uppercase;
+  color: inherit;
+  padding: inherit;
+}
+.navbar li:hover {
+  background-color: #111;
+}
+.navbar li:hover.starwars {
+  background-color: #111;
+  color: #ffd959;
+}
+.navbar li:hover.empire {
+  background-color: #111;
+  color: #0196ff;
+}
+.navbar li:hover.jedi {
+  background-color: #111;
+  color: #961017;
+}
+.navbar li:hover.main {
+  background-color: #111;
+  color: #fff;
+}
+.footer-container-top {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 40px;
+}
+.footer-container-top ul {
+  list-style-type: none;
+}
+.footer-logo {
+  cursor: pointer;
+}
+.footer-characters ul > li > a, .footer-films ul > li > a {
+  color: #2a3b5d;
+}
+.footer-films ul > li > a:hover.starwars {
+  color: #ffd959;
+}
+.footer-films ul > li > a:hover.empire {
+  color: #0196ff;
+}
+.footer-films ul > li > a:hover.jedi {
+  color: #961017;
+}
+.footer-characters ul > li > a:hover {
+  color: #fff;
+}
+.footer-top-right {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.footer-recommendation {
+  max-width: 660px;
+}
+.footer-recommendation a {
+  color: lightblue;
+  font-weight: bold;
+}
+.footer-container-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 10px;
+}
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-links a > img {
+  width: 130px;
+  height: 52px;
+  cursor: pointer;
+}
+.center-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container-padding {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.index-container {
+  display: flex;
+  flex-flow: column;
+}
+.banner-margin {
+  margin-top: 110px;
+}
+.banner-container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+}
+.main-logo-container {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+.main-logo-container img {
+  width: 504px;
+  height: 252px;
+}
+.main-logo-container > h1 {
+  font-size: 106px;
+  font-weight: 600;
+  text-transform: uppercase; 
+  -webkit-text-stroke: 10px #fff; 
+  paint-order: stroke fill;  
+}
+.index-poster-container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+}
+.index-posters {
+  padding: 20px;
+}
+.index-posters img{
+  padding: 5px;
+}
+.index-message-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.index-message-container p {
+  max-width: 1060px;
+  font-size: 28px;
+}
+.index-desc-container {
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.index-image-container {
+  height: 1080px;
+}
+.index-desc-container aside {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.index-desc-left, .index-desc-right {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  max-width: 700px;
+}
+.index-desc {
+  max-width: 440px;
+}
+.index-desc p {
+  text-align: justify;
+}
+.character-container-container {
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.character-buttons-container {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+.character-buttons-container div {
+  max-width: 1000px;
+}
+.character-info {
+  margin-top: 100px;
+}
+.character-info-header h1 {
+  font-size: 46px;
+}
+.character-grid {
+  display: grid;
+  grid-template-columns: 200px auto;
+}
+.grid-scene {
+  text-align: right;
+}
+.film-main-container {
+  display: flex;
+}
+.film-container  {
+  margin-top: 60px;
+  width: 100%;
+}
+.film-logo-container {
+  display: flex;
+  justify-content: center;
+}
+.film-logo-container img {
+  height: 320px;
+}
+.film-details-container {
+  display: flex;
+  justify-content: center;
+}
+.film-details {
+  max-width: 970px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 1;
+}
+.film-stats {
+  display: grid;
+  grid-template-columns: 150px auto;
+  font-size: 20px;
+  max-width: 520px;
+}
+.film-posters-container {
+  display: flex;
+  flex-flow: row wrap;
+}
+.film-posters-container img {
+  padding: 5px;
+}
+.far-away-container {
+  color: lightblue;
+  height: 600px;
+}
+.far-away-container p {
+  font-size: 4em;
+  max-width: 590px;
+}
+.crawl {  
+  color: #ffd959;
+  max-width: 364px;
+}
+.crawl h2, h3  {
+  text-align: center;
+}
+.crawl h2 {
+  font-size: 40px;
+  text-transform: uppercase;
+  margin: 1rem 0;
+}
+.crawl > p {
+  font-size: 32px;
+  text-align: justify;
+  margin-bottom: 3rem;
+}
+.scripter-container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+}
+.scripter-container div {
+  border-width: 8px;
+  font-size: 18px;
+}
+.scripter {
+  display: flex;
+  flex-flow: column;
+  flex: 1;
+  border-radius: 5px;
+  border-style: solid;
+}
+.scripter-intro {
+  display: flex;
+  justify-content: center;
+}
+.scripter-header {
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+  border-bottom: solid;
+}
+.scripter-title h1, .scripter-number h1 {
+  font-size: 26px;
+  padding: 10px;
+}
+.scripter-screen {
+  height: 510px;
+  overflow-y: scroll;
+  padding: 20px 40px;
+  border-bottom: solid;
+}
+.scripter-controls {
+  display: flex;
+  flex-flow: row wrap;
+}
+.scripter-controls button {
+  flex-grow: 3;
+}
+.scripter-display {
+  width: 210px;
+}
+.scripter-controls button:first-child, button:last-child, button:nth-child(2), button:nth-child(6) {
+  flex-grow: 1;
+}
+.scripter-controls button {
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  transition: background-color 0.6s;
+}
+.scripter-controls button:hover {
+  background-color: rgb(0, 0, 0, 0.3);
+  background-blend-mode: darken;
+}
+.scripter-display {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  border-left-style: solid;
+  border-right-style: solid;
+}
+.character-container {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  max-width: 1000px
+}
+.character-info-header {
+  text-align: center;
+}
+.character-container a {
+  border: 8px solid transparent;
+  transition: border-radius 2s, border 0.5s;
+}
+.character-container a:hover {
+  border-radius: 5px;
+  border: 8px solid lightblue;
+}
+.error-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+.error-message > * {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+.error-message h1 {
+  font-size: 96px;
+}
+.error-message p {
+  font-size: 48px;
+}
+.about {
+  display: flex;
+  flex-flow: row wrap;
+  background-color: #111;
+}
+.about-side-panel {
+  display: flex;
+  flex-grow: 3;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color:rgba(0, 0, 0, 0.5);
+  background-blend-mode: darken;
+}
+.about-text-container {
+  margin-top: 50px;
+  display: flex;
+  flex-grow: 4;
+  align-items: center;
+  justify-content: center;
+}
+.about-text {
+  font-size: 14px;
+  max-width: 640px;
+  padding: 40px 20px;
+}
+.about-text p {
+  text-align: justify;
+}
+.img-container-size {
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color:rgba(0, 0, 0, 0.6);
+  background-blend-mode: darken;
+}
+.img-full-size {
+  height: 100vh;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color:rgba(0, 0, 0, 0.6);
+  background-blend-mode: darken;
+}
+.bg-img-main {
+  background-image: url("/img/bg/films.webp");
+}
+.bg-img-intro {
+  background-image: url("/img/bg/intro.webp");
+}
+.bg-vader-luke {
+  background-image: url("/img/bg/vader-luke.webp");  
+}
+.bg-img-starwars {
+  background-image: url("/img/bg/starwars.webp");  
+}
+.bg-img-empire {
+  background-image: url("/img/bg/empire.webp");  
+}
+.bg-img-jedi {
+  background-image: url("/img/bg/jedi.webp");  
+}
+.bg-img-characters-one {
+  background-image: url("/img/bg/characters-one.webp");
+}
+.bg-img-characters-two {
+  background-image: url("/img/bg/characters-two.webp");
+}
+.bg-img-about {
+  background-image: url("/img/bg/about.webp");
+}
+.img-crawl {
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  background-image: url("/img/bg/stars.webp");
+  min-height: 200%;
+}
+.character-buttons-container {
+  padding: 10px;
+}
+.radio-toolbar {
+  background-color: #000;
+}
+.radio-toolbar input[type="radio"] {
+  display: none;
+}
+.radio-toolbar label {
+  display: inline-block;
+  background-color: #222;
+  padding: 6px 22px;
+  margin: 4px 2px;
+  border-radius: 5px;
+  font-size: 28px;
+  cursor: pointer;
+  transition: background-color 0.6s, color 0.3s;
+}
+.radio-toolbar label:hover.starwars-radio {
+  color: #ffd959;
+  background-color: rgb(0, 0, 0, 0.3);
+  background-blend-mode: darken;
+}
+.radio-toolbar label:hover.empire-radio {
+  color: #0196ff;
+  background-color: rgb(0, 0, 0, 0.3);
+  background-blend-mode: darken;
+}
+.radio-toolbar label:hover.jedi-radio {
+  color: #961017;
+  background-color: rgb(0, 0, 0, 0.3);
+  background-blend-mode: darken;
+}
+.character-radio, .film-radio {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  text-transform: uppercase;
+  text-align: center;
+}
+.radio-toolbar input[type="radio"]:checked+label {
+  background-color: #2a3b5d;
+}
+.radio-toolbar input[type="radio"]:checked+label.starwars-radio {
+  color: #ffd959;
+}
+.radio-toolbar input[type="radio"]:checked+label.empire-radio {
+  color: #0196ff;
+}
+.radio-toolbar input[type="radio"]:checked+label.jedi-radio {
+  color: #961017;
+}
+@media screen and (max-width: 760px) {
+  .about-text-container {
+    margin-top: 150px;
+  }
+}
+@media screen and (max-width: 700px) {
+  .main-logo-container {
+    margin-top: 150px;
+  }
+  .index-poster-container {
+    visibility: hidden;
+    height: 0px;
+  }
+  .film-logo-container {
+    margin-top: 130px;
+  }
+  .character-info {
+    margin-top: 240px;
+  }
+}
+@media screen and (max-width: 500px) {
+  .main-logo-container img {
+    width: 100%;
+  }
+  .film-logo-container img {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 430px) {
+  .film-posters-container {
+    visibility: hidden;
+    height: 0px;
+  }
+  .about-text-container {
+    margin-top: 200px;
+  }
+}

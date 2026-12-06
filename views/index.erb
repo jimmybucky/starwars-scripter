@@ -1,0 +1,88 @@
+<div class="index-container img-full-size bg-img-main">
+    <div class="banner-margin">
+        <div class="banner-container">
+            <div class="main-logo-container">
+                <img src="/img/logos/logo.png">
+                <h1 class="header-font main-colour">Scripter</h1>
+            </div>
+            <div class="index-poster-container">
+                <div class="index-posters">
+                    <img src="/img/posters/starwars-two.jpg" />
+                    <img src="/img/posters/empire-three.jpg" />
+                    <img src="/img/posters/jedi-one.jpg" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="index-message-container">
+        <p>
+            Experience the greatest movie trilogy of all time in a whole new way. 
+            By going back to where it all began. The pages of the original scripts.
+        </p>
+    </div>
+</div>
+<div class="index-desc-container container-padding">
+    <div class="index-desc-left">
+        <aside class="main-colour"><i class="star-wars-icon fa fa-rebel"></i></aside>
+        <div class="index-desc">
+            <p>
+                Discover the wider galaxy George Lucas first envisioned when he first put pen 
+                to paper. Take a deeper look at what George saw when creating an entire galaxy
+                of star cruisers and planets, of an Empire and it's Rebellion, and stories of the now 
+                and the past featuring characters like Darth Vader, Luke Skywalker, Princess 
+                Leia, Obi-Wan Kenobi, Han Solo, Chewbacca, R2-D2, C-3P0, Jabba the Hutt and 
+                Anakin Skywalker.
+            </p>
+            <p>
+                Read through the three orginal Star Wars scripts film by film, scene by scene and 
+                character by character as they were first intended. Discover a host of extra 
+                scenes and read the scenes you remember so well that really do show why these films 
+                have been so successful and have stood the test of time.
+            </p>
+            <p>
+                Discover how many scenes each film has? How many scenes each character appears in? 
+                Which character appears in the most scenes? You might be surprised by the results!
+            </p>
+            <p>
+                Discover which scenes never made the cut and which scenes made it to production only 
+                to end up on the cutting room floor. Best of all, discover all those scenes that really
+                do paint a bigger picture of this already great story in just a matter of a few clicks.
+            </p>
+        </div>
+    </div>
+    <div class="index-desc-right">
+        <div class="index-desc">
+            <p>
+                If you do want to read the full original script for Star Wars, The Empire Strikes Back
+                or Return of the Jedi then click on the link at the top of the page and enjoy. If however 
+                you want to see scenes by a specific character then go to the character break down at the 
+                bottom of each page and select the character of your choice.
+            </p>
+            <p>
+                As of now there are only eight characters to choose from, although there is a hidden 
+                ninth character. If you want to find out which character it is, simply search through 
+                the wonderful images on this site and find the one item that really doesn’t belong. 
+                When you find that, you’ll find the hidden character.
+            </p>
+            <p>
+                As of now characters are only referenced to scenes by spoken words. If a character 
+                has no spoken words, they don’t get included in a scene and subsequently the film itself. 
+                This is why Boba Fett only features in The Empire Strikes Back and not Return of the Jedi. 
+                More characters and full scene references are in development and will be made available in the 
+                very near future.
+            </p>
+            <p>
+                Features such as locations, vehicles and a search facility are still in development and 
+                will be released in good time. Enjoy the site.
+            </p>
+        </div>
+        <aside class="main-colour"><i class="star-wars-icon fa fa-empire"></i></aside>
+    </div>
+</div>
+<div class="index-image-container bg-img-intro img-container-size"></div>
+<div class="container-padding">
+    <%= erb :"partials/scripter", :locals => { :scene => @scene, :scene_count => @scene_count, :scripter_style => "main", :scripter_type => "index", :scripter_data => "" } %>
+</div>
+<div class="container-padding center-container bg-img-characters-one img-container-size">
+    <%= erb :"partials/characters", :locals => { :characters => @characters } %>
+</div>

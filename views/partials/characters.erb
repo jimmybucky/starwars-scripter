@@ -1,0 +1,5 @@
+<div class="character-container">
+<% characters.each do | character | %>
+    <a href="/character/<%= character[:slug] %>"><img alt="<%= character[:name] %>" src="/img/characters/<%= character[:image] %>-sml.jpg" /></a>
+<% end %>
+</div>

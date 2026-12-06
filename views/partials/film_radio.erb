@@ -1,0 +1,6 @@
+<div class="film-radio-toolbar radio-toolbar">
+<% films.each_with_index do | film, index | %>
+    <input type="radio" id="film-radio-<%= (index + 1) %>" name="film-radios" value="<%= film[:code] %>" onchange="changeSelectedFilm(this);" autocomplete="off" <%= "checked" if index.eql?(0) %>>
+    <label for="film-radio-<%= (index + 1) %>" class="<%= film[:code] %>-radio"><%= film[:title] %></label>
+<% end %>
+</div>
