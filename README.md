@@ -79,7 +79,7 @@ To run the Star Wars Scripter website run any of the following:
 ```console
 bundle install
 bundle exec rake db:migrate db:seed
-rake -p 1977
+rackup -p 1977
 ```
 
 ### Running in Docker Container with SQLite3
