@@ -14,7 +14,7 @@ class CharacterController < BaseController
     @characters = characters.delete_if { | character | character[:id].eql?(@character[:id]) }
         
     @scripter_characters = CharacterFactory::by_character_and_film(@character[:id], film_ids.first)
-    @scene = ScripterFactory::character_intro(@character[:name], film_ids.first, @films[0][:no_of_scenes])
+    @scene = ScripterFactory::character_intro(@character[:name], film_ids.first, @films[0][:title], @films[0][:no_of_scenes])
 
     @title = @title.concat(" - #{ @character[:name] }")
 

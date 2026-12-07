@@ -74,7 +74,7 @@ class ScipterController < BaseController
     scenes = self.get_character_scenes(character[:id], film[:id], selected_character_slug)    
     scene = self.get_scene(scene_id, command, scenes)
 
-    return self.character_intro(character[:name], film[:id], scenes.count) if scene.nil?
+    return self.character_intro(character[:name], film[:id], film[:title], scenes.count) if scene.nil?
 
     scene[:scene_events] = SceneFactory::scene_events_by_scene_id(scene[:id])
     scene_index = scenes.index { | index_scene | index_scene[:id].eql?(scene[:id]) }
@@ -96,8 +96,8 @@ class ScipterController < BaseController
     return JSON.generate(scene)
   end
 
-  def character_intro(name, film_id, scene_count)
-    scene = ScripterFactory::character_intro(name, film_id, scene_count)
+  def character_intro(name, film_id, film, scene_count)
+    scene = ScripterFactory::character_intro(name, film_id, film, scene_count)
 
     content_type :json
     return JSON.generate(scene)

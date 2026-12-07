@@ -14,12 +14,14 @@ module ScripterFactory
     return scene
   end
 
-  def self.character_intro(name, film_id, scene_count)
+  def self.character_intro(name, film_id, film, scene_count)
     scene = self.create_scene(name.upcase, film_id, scene_count)
     
     scene[:scene_events] = [
       self.create_scene_event("<br />"),
       self.create_scene_event("scenes for #{ name }".upcase),
+      self.create_scene_event("<br />"),
+      self.create_scene_event("for #{ film }".upcase),
       self.create_scene_event("<br />"),
       self.create_scene_event("Use the buttons below to change film"),
       self.create_scene_event("or to filter scenes by character"),
@@ -37,7 +39,7 @@ module ScripterFactory
     scene[:scene_events] = [
       self.create_scene_event("<br />"),
       self.create_scene_event("This is the Scripter"),
-      self.create_scene_event("This is what is used to read the scripts. The scripter controls work as follows."),
+      self.create_scene_event("The Scripter is used to read the scripts. The Scripter controls work as follows:"),
       self.create_scene_event("> - Next Scene"),
       self.create_scene_event("< - Previous Scene"),
       self.create_scene_event(">> - Ten Scenes Forward"),
